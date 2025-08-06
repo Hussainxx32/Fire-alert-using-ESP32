@@ -1,13 +1,13 @@
 #define BLYNK_TEMPLATE_ID "TMPL6Mlv6iGdZ"
 #define BLYNK_TEMPLATE_NAME "fire alert using ESP32"
-#define BLYNK_AUTH_TOKEN "clgj3df61uDSjtW7uSM2ynAc48wMChp0"
+#define BLYNK_AUTH_TOKEN "" //hidden for privacy reasons
 
 #include <WiFi.h>            // to connect WIFI to ESP32
 #include <WiFiClient.h>      // to manage WIFI connection
 #include <BlynkSimpleEsp32.h>
 
-char ssid[] = "Abdullah.Ah";
-char pass[] = "Abdullah0597991123";
+char ssid[] = "";  //hidden for privacy reasons
+char pass[] = "";   //hidden for privacy reasons
 
 #define flamedata 18  // connect the flame sensor to ESP32
 #define led 2         // connect the LED to ESP32
